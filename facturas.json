@@ -1,0 +1,16 @@
+[
+  {
+    "Numero": 1,
+    "Fecha": "2026-01-20T02:15:09.1262509-04:00",
+    "Detalles": [
+      {
+        "Producto": {
+          "Id": 42,
+          "Nombre": "Pollo",
+          "Precio": 50
+        },
+        "Cantidad": 3
+      }
+    ]
+  }
+]

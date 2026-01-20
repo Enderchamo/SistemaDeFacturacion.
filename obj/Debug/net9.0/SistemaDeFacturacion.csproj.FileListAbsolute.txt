@@ -1,0 +1,14 @@
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.AssemblyInfoInputs.cache
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.AssemblyInfo.cs
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.csproj.CoreCompileInputs.cache
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\bin\Debug\net9.0\SistemaDeFacturacion.exe
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\bin\Debug\net9.0\SistemaDeFacturacion.deps.json
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\bin\Debug\net9.0\SistemaDeFacturacion.runtimeconfig.json
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\bin\Debug\net9.0\SistemaDeFacturacion.dll
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\bin\Debug\net9.0\SistemaDeFacturacion.pdb
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.dll
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\refint\SistemaDeFacturacion.dll
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.pdb
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\SistemaDeFacturacion.genruntimeconfig.cache
+C:\Users\Vicma\Desktop\SistemaDeFacturacion\SistemaDeFacturacion\obj\Debug\net9.0\ref\SistemaDeFacturacion.dll
